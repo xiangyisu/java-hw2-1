@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;p24.java&apos; to &apos;p24/src&apos;&#x0D;&#x0A;- Original project: &apos;p24&apos;&#x0D;&#x0A;- Destination element: &apos;p24/src&apos;&#x0D;&#x0A;- Original element: &apos;p24.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move file" destination="/src" element1="p24.java" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1762856322180" units="0" version="1.0"/>
+</session>
